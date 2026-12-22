@@ -34,12 +34,14 @@
 
 ## Windows 11 Desktop Suite (Microsoft Store)
 
-Six native, featherweight Windows 11 utilities (`<200 KB` MSIX packages) — **one-time purchase with a 7-day free trial**, zero cloud accounts, zero subscriptions, and zero telemetry.
+Eight native, featherweight Windows 11 utilities (`<200 KB` MSIX packages) — **one-time purchase with a 7-day free trial**, zero cloud accounts, zero subscriptions, and zero telemetry.
 
 | App | What It Solves | Price + Trial | Links |
 | :--- | :--- | :---: | :--- |
 | **ClipVault &mdash; Smart Clipboard** | Persistent searchable clipboard history surviving reboots, pinned snippets vault, 1-click Plain-Text Paste &amp; Privacy Pause mode | **$4.99** · 7d Trial | [Microsoft Store](https://apps.microsoft.com/detail/9PL4HBX3N2DS) · [Guide](https://prgrow.github.io/prgrow-marketplace-docs/clipvault/) |
 | **SnapDesk &mdash; Window Layouts** | 1-click multi-monitor workspace capture &amp; restore, global hotkeys, 8 Quick-Snap zones &amp; automatic monitor-wake restore | **$5.99** · 7d Trial | [Microsoft Store](https://apps.microsoft.com/detail/9PL528BFP8P8) · [Guide](https://prgrow.github.io/prgrow-marketplace-docs/snapdesk/) |
+| **FocusDim &mdash; OLED Dimmer** | Auto-dim inactive monitors so your active display pops, pure `#000000` OLED blackout hotkey, idle burn-in guard &amp; 1-click hide desktop icons | **$4.99** · 7d Trial | [Microsoft Store](https://apps.microsoft.com/detail/9NGST8HSHSNR) · [Guide](https://prgrow.github.io/prgrow-marketplace-docs/focusdim/) |
+| **DropConvert &mdash; Image Converter** | Offline drag-and-drop batch converter (HEIC/WebP/PNG/JPG/GIF &rarr; PNG/JPG/ICO/BMP/TIFF), smart resize presets &amp; EXIF/GPS stripper | **$4.99** · 7d Trial | [Microsoft Store](https://apps.microsoft.com/detail/9P568DTZVN44) · [Guide](https://prgrow.github.io/prgrow-marketplace-docs/dropconvert/) |
 | **VitalsBar &mdash; PC Telemetry** | Floating dark-glass CPU, NVIDIA GPU Temp/Load, RAM, Net &amp; Game Ping HUD with expandable live sparklines — zero HWiNFO | **$4.99** · 7d Trial | [Microsoft Store](https://apps.microsoft.com/detail/9P9H8KMMK42D) · [Guide](https://prgrow.github.io/prgrow-marketplace-docs/vitalsbar/) |
 | **DeskSwitch &mdash; Monitor Control** | System-tray DDC/CI monitor input switcher (DP / HDMI / USB-C), hardware backlight sliders &amp; Capture Current Input | **$5.99** · 7d Trial | [Microsoft Store](https://apps.microsoft.com/detail/9NCNRLML69RH) · [Guide](https://prgrow.github.io/prgrow-marketplace-docs/deskswitch/) |
 | **MixTray &mdash; App Audio Mixer** | Native tray per-app volume sliders (Discord, games, Spotify, Chrome), active-app hotkeys &amp; 1-click Headset &harr; Speakers | **$4.99** · 7d Trial | [Microsoft Store](https://apps.microsoft.com/detail/9P7XMHKQFT7Q) · [Guide](https://prgrow.github.io/prgrow-marketplace-docs/mixtray/) |

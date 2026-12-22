@@ -32,7 +32,7 @@
   <!-- Stat Pills -->
   <g transform="translate(44, 214)">
     <rect x="0" y="0" width="212" height="44" rx="12" fill="#131e2e" stroke="#a78bfa" stroke-width="1.5"/>
-    <text x="106" y="27" text-anchor="middle" fill="#e9d5ff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">12 Native Products</text>
+    <text x="106" y="27" text-anchor="middle" fill="#e9d5ff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">14 Native Products</text>
 
     <rect x="228" y="0" width="236" height="44" rx="12" fill="#131e2e" stroke="#38bdf8" stroke-width="1.5"/>
     <text x="346" y="27" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">100% Local &amp; Offline</text>
