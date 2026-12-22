@@ -77,6 +77,8 @@ Eight native, featherweight Windows 11 utilities (`<200 KB` MSIX packages) — *
 | **RedactShot** | 1-click tab screenshot with instant local auto-blur for emails, currency, phones &amp; API keys + pixelate/blackout canvas | Chrome &amp; Edge | [Guide](https://prgrow.github.io/prgrow-marketplace-docs/redactshot/) |
 | **TabVault** | Offline fuzzy tab search across windows, 1-click workspace saving, duplicate closer &amp; 30-min crash snapshots | Chrome &amp; Edge | [Guide](https://prgrow.github.io/prgrow-marketplace-docs/tabvault/) |
 | **TableSnap** | Auto-detect HTML tables &amp; ARIA grids and copy cleanly to Google Sheets / Excel or export CSV, JSON &amp; Markdown | Chrome &amp; Edge | [Guide](https://prgrow.github.io/prgrow-marketplace-docs/tablesnap/) |
+| **ClipReply** | Offline slash-command text expander (`;intro`, `;followup`) for Gmail, Slack &amp; LinkedIn with `{{date}}` tokens | Chrome &amp; Edge | [Guide](https://prgrow.github.io/prgrow-marketplace-docs/clipreply/) |
+| **DealLens** | Side-panel real estate Cash Flow, Cap Rate, Cash-on-Cash ROI &amp; DSCR calculator with 1-click listing scan &amp; CSV export | Chrome &amp; Edge | [Guide](https://prgrow.github.io/prgrow-marketplace-docs/deallens/) |
 
 ---
 
