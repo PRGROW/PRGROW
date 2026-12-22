@@ -70,6 +70,16 @@ Eight native, featherweight Windows 11 utilities (`<200 KB` MSIX packages) — *
 
 ---
 
+## Browser Extensions (Chrome &amp; Microsoft Edge — Manifest V3)
+
+| Extension | What It Solves | Platforms | Guide &amp; Privacy |
+| :--- | :--- | :---: | :--- |
+| **RedactShot** | 1-click tab screenshot with instant local auto-blur for emails, currency, phones &amp; API keys + pixelate/blackout canvas | Chrome &amp; Edge | [Guide](https://prgrow.github.io/prgrow-marketplace-docs/redactshot/) |
+| **TabVault** | Offline fuzzy tab search across windows, 1-click workspace saving, duplicate closer &amp; 30-min crash snapshots | Chrome &amp; Edge | [Guide](https://prgrow.github.io/prgrow-marketplace-docs/tabvault/) |
+| **TableSnap** | Auto-detect HTML tables &amp; ARIA grids and copy cleanly to Google Sheets / Excel or export CSV, JSON &amp; Markdown | Chrome &amp; Edge | [Guide](https://prgrow.github.io/prgrow-marketplace-docs/tablesnap/) |
+
+---
+
 ## Engineering Philosophy
 
 - **100% Local &amp; Offline:** Every app and plugin runs natively on your machine with zero cloud accounts, zero external telemetry, and zero background subscriptions.
